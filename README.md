@@ -156,6 +156,155 @@ namespace ConsoleApp1
             Console.WriteLine(txt2); //It's alright.
             string txt3 = "The character \\ is called backslash.";
             Console.WriteLine(txt3); //The character \ is called backslash.
+
+             //C# If ... Else
+ /*Use "if" to specify a block of code to be executed, if a specified condition is true
+ Use "else" to specify a block of code to be executed, if the same condition is false
+ Use "else if" to specify a new condition to test, if the first condition is false
+ Use switch to specify many alternative blocks of code to be executed*/
+
+ //if Statement
+ if (20 > 18)
+ {
+     Console.WriteLine("20 is greater than 18");
+ }
+
+ //else Statement
+ int time = 20;
+ if (time < 18)
+ {
+     Console.WriteLine("Good day.");
+ }
+ else
+ {
+     Console.WriteLine("Good evening.");
+ }
+
+ //else if Statement
+ int time1 = 22;
+ if (time1 < 10)
+ {
+     Console.WriteLine("Good morning.");
+ }
+ else if (time1 < 20)
+ {
+     Console.WriteLine("Good day.");
+ }
+ else
+ {
+     Console.WriteLine("Good evening.");
+ }
+ // Outputs "Good evening."
+
+ //Short Hand If...Else     "variable = (condition) ? expressionTrue :  expressionFalse;"
+ int time2 = 20;
+ string result = (time2 < 18) ? "Good day." : "Good evening.";
+ Console.WriteLine(result);
+
+ // C# Switch Statements
+ /*Use the switch statement to select one of many code blocks to be executed.
+    The switch expression is evaluated once
+    The value of the expression is compared with the values of each case
+    If there is a match, the associated block of code is executed
+    The break and default keywords will be described later in this chapter*/
+
+ int day = 4;
+ switch (day)
+ {
+     case 1:
+         Console.WriteLine("Monday");
+         break;
+     case 2:
+         Console.WriteLine("Tuesday");
+         break;
+     case 3:
+         Console.WriteLine("Wednesday");
+         break;
+     case 4:
+         Console.WriteLine("Thursday");
+         break;
+     case 5:
+         Console.WriteLine("Friday");
+         break;
+     case 6:
+         Console.WriteLine("Saturday");
+         break;
+     case 7:
+         Console.WriteLine("Sunday");
+         break;
+     default:
+         Console.WriteLine("There is no day ");  //The default keyword is optional and specifies some code to run if there is no case match:
+         break;
+ }// Outputs "Thursday" (day 4)
+
+
+ //C# While Loop
+ /*Loops can execute a block of code as long as a specified condition is reached.
+
+ Loops are handy because they save time, reduce errors, and they make code more readable.
+ The while loop loops through a block of code as long as a specified condition is True*/
+
+ int i = 0;
+ while (i < 5)
+ {
+     Console.WriteLine(i);
+     i++;
+ }
+
+ //The Do/While Loop
+ /*The do/while loop is a variant of the while loop. This loop will execute the code block once, before checking if the condition is true,
+  * then it will repeat the loop as long as the condition is true.
+  * The example below uses a do/while loop. The loop will always be executed at least once, even if the condition is false,
+  * because the code block is executed before the condition is tested:*/
+ int ii = 0;
+ do
+ {
+     Console.WriteLine(i);
+     ii++;
+ }
+ while (ii < 5);
+
+ //C# For Loop
+ //When you know exactly how many times you want to loop through a block of code, use the for loop instead of a while loop:
+ for (int L = 0;  L < 5;  L++)
+    //variable,condition,increases a value 
+ {
+     Console.WriteLine(L);
+ }
+
+ //Nested Loops
+ //It is also possible to place a loop inside another loop. This is called a nested loop.
+ //The "inner loop" will be executed one time for each iteration of the "outer loop":
+ for (int O = 1; O <= 2; ++O)
+ {
+     Console.WriteLine("Outer: " + O);  // Executes 2 times
+
+     // Inner loop
+     for (int R = 1; R <= 3; R++)
+     {
+         Console.WriteLine(" Inner: " + R); // Executes 6 times (2 * 3)
+     }
+ }
+ //The foreach Loop
+ //There is also a foreach loop, which is used exclusively to loop through elements in an array(or other data sets):
+ string[] cars = { "Volvo", "BMW", "Ford", "Mazda" };
+ foreach (string V in cars)
+       //(type variableName in arrayName)
+ {
+     Console.WriteLine(V);
+ }
+
+ //C# Continue
+ //The continue statement breaks one iteration (in the loop),
+ //if a specified condition occurs, and continues with the next iteration in the loop.
+ for (int u = 0; i < 10; i++)
+ {
+     if (u == 4)
+     {
+         continue;
+     }
+     Console.WriteLine(u);//Out put will be 012356789
+ }
         }
     }
 }
